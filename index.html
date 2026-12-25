@@ -1,0 +1,512 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="M-Ganey Spare Parts Co. — quality car spare parts for dependable performance."
+    />
+    <title>M-Ganey Spare Parts Co. | Car Parts</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav container" aria-label="Main navigation">
+        <a class="brand" href="#home" aria-label="M-Ganey Spare Parts home"
+          ><img
+            src="assets/mganey-logo.webp"
+            alt="M-Ganey Spare Parts Co. logo"
+        /></a>
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Open navigation"
+          aria-expanded="false"
+        >
+          <span></span><span></span><span></span>
+        </button>
+        <div class="nav-links" id="navLinks">
+          <a class="nav-link active" href="#home">Home</a>
+          <a class="nav-link" href="#products">Products</a>
+          <a class="nav-link" href="#about">About us</a>
+          <a class="nav-link" href="#contact">Contact</a>
+        </div>
+        <div class="nav-actions">
+          <button
+            class="theme-toggle"
+            id="themeToggle"
+            aria-label="Switch to dark mode"
+            title="Toggle theme"
+          >
+            <svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" />
+              <path
+                d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"
+              />
+            </svg>
+            <svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M20.2 15.2A8.5 8.5 0 0 1 8.8 3.8 8.6 8.6 0 1 0 20.2 15.2Z"
+              />
+            </svg>
+          </button>
+          <a
+            class="nav-cta"
+            href="https://wa.me/252612229946"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Contact us <span>↗</span>
+          </a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-photo"></div>
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+          <div class="eyebrow light"><span></span> M-GANEY SPARE PARTS CO.</div>
+          <h1>Quality parts.<br /><em>Confident</em> journeys.</h1>
+          <p>
+            Find the car spare parts you need, from everyday maintenance
+            essentials to important replacement components.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#products"
+              >Explore products <b>↗</b></a
+            ><a class="button outline" href="#contact">Get in touch</a>
+          </div>
+          <div class="hero-caption">
+            <i></i> CAR SPARE PARTS • QUALITY • SERVICE
+          </div>
+        </div>
+      </section>
+
+      <section class="intro-strip">
+        <div class="container intro-inner">
+          <div><b>01</b><span>Car spare parts</span></div>
+          <div><b>02</b><span>Carefully selected items</span></div>
+          <div><b>03</b><span>Here to help you find the right part</span></div>
+        </div>
+      </section>
+
+      <section class="section products-section" id="products">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <div class="eyebrow"><span></span> OUR PRODUCT RANGE</div>
+              <h2>Explore our <em>products.</em></h2>
+            </div>
+          </div>
+          <div class="filter-wrap">
+            <div class="filter-label">FILTER BY TYPE</div>
+            <div class="filter-row" role="group" aria-label="Filter products">
+              <button
+                class="filter-chip selected"
+                data-filter="All"
+                aria-pressed="true"
+              >
+                All products
+              </button>
+              <button class="filter-chip" data-filter="Suspension">
+                Suspension
+              </button>
+              <button class="filter-chip" data-filter="Brakes">Brakes</button>
+              <button class="filter-chip" data-filter="Drivetrain">
+                Drivetrain
+              </button>
+              <button class="filter-chip" data-filter="Clutch">Clutch</button>
+              <button class="filter-chip" data-filter="Filters">Filters</button>
+              <button class="filter-chip" data-filter="Engine">Engine</button>
+              <button class="filter-chip" data-filter="Electrical">
+                Electrical
+              </button>
+            </div>
+          </div>
+          <div class="product-grid" id="productGrid">
+            <article class="product-card" data-category="Suspension">
+              <div class="product-image">
+                <img
+                  src="assets/shock-absorber-lineup.png"
+                  alt="Shock absorber set"
+                /><span class="product-code">MG • 001</span>
+              </div>
+              <div class="product-info">
+                <h3>Shock Absorber Set</h3>
+                <p>Suspension</p>
+                <strong>Price on request</strong>
+              </div>
+            </article>
+            <article class="product-card" data-category="Suspension">
+              <div class="product-image">
+                <img
+                  src="assets/front-strut.png"
+                  alt="Front suspension strut"
+                /><span class="product-code">MG • 002</span>
+              </div>
+              <div class="product-info">
+                <h3>Front Strut</h3>
+                <p>Suspension</p>
+                <strong>Price on request</strong>
+              </div>
+            </article>
+            <article class="product-card" data-category="Suspension">
+              <div class="product-image">
+                <img
+                  src="assets/rear-shock.png"
+                  alt="Rear shock absorber"
+                /><span class="product-code">MG • 003</span>
+              </div>
+              <div class="product-info">
+                <h3>Rear Shock Absorber</h3>
+                <p>Suspension</p>
+                <strong>Price on request</strong>
+              </div>
+            </article>
+            <article class="product-card" data-category="Brakes">
+              <div class="product-image">
+                <img src="assets/brake-pads.png" alt="Brake pads" /><span
+                  class="product-code"
+                  >MG • 004</span
+                >
+              </div>
+              <div class="product-info">
+                <h3>Brake Pads</h3>
+                <p>Brakes</p>
+                <strong>Price on request</strong>
+              </div>
+            </article>
+            <article class="product-card" data-category="Drivetrain">
+              <div class="product-image">
+                <img src="assets/cv-joint.png" alt="CV joint" /><span
+                  class="product-code"
+                  >MG • 005</span
+                >
+              </div>
+              <div class="product-info">
+                <h3>CV Joint</h3>
+                <p>Drivetrain</p>
+                <strong>Price on request</strong>
+              </div>
+            </article>
+            <article class="product-card" data-category="Clutch">
+              <div class="product-image">
+                <img
+                  src="assets/clutch-pressure-plate.png"
+                  alt="Clutch pressure plate"
+                /><span class="product-code">MG • 006</span>
+              </div>
+              <div class="product-info">
+                <h3>Clutch Pressure Plate</h3>
+                <p>Clutch</p>
+                <strong>Price on request</strong>
+              </div>
+            </article>
+            <article class="product-card" data-category="Clutch">
+              <div class="product-image">
+                <img src="assets/clutch-kit.png" alt="Clutch kit" /><span
+                  class="product-code"
+                  >MG • 007</span
+                >
+              </div>
+              <div class="product-info">
+                <h3>Clutch Kit</h3>
+                <p>Clutch</p>
+                <strong>Price on request</strong>
+              </div>
+            </article>
+            <article class="product-card" data-category="Clutch">
+              <div class="product-image">
+                <img src="assets/clutch-disc.png" alt="Clutch disc" /><span
+                  class="product-code"
+                  >MG • 008</span
+                >
+              </div>
+              <div class="product-info">
+                <h3>Clutch Disc</h3>
+                <p>Clutch</p>
+                <strong>Price on request</strong>
+              </div>
+            </article>
+            <article class="product-card" data-category="Filters">
+              <div class="product-image">
+                <img src="assets/oil-filter.png" alt="Engine oil filter" /><span
+                  class="product-code"
+                  >MG • 009</span
+                >
+              </div>
+              <div class="product-info">
+                <h3>Oil Filter</h3>
+                <p>Filters</p>
+                <strong>Price on request</strong>
+              </div>
+            </article>
+            <article class="product-card" data-category="Filters">
+              <div class="product-image">
+                <img
+                  src="assets/oil-filter-pair.png"
+                  alt="Oil filter pair"
+                /><span class="product-code">MG • 010</span>
+              </div>
+              <div class="product-info">
+                <h3>Oil Filter Pair</h3>
+                <p>Filters</p>
+                <strong>Price on request</strong>
+              </div>
+            </article>
+            <article class="product-card" data-category="Engine">
+              <div class="product-image">
+                <img src="assets/engine-oil.png" alt="Engine oil" /><span
+                  class="product-code"
+                  >MG • 011</span
+                >
+              </div>
+              <div class="product-info">
+                <h3>Engine Oil</h3>
+                <p>Engine</p>
+                <strong>Price on request</strong>
+              </div>
+            </article>
+            <article class="product-card" data-category="Engine">
+              <div class="product-image">
+                <img
+                  src="assets/head-gasket.png"
+                  alt="Engine head gasket"
+                /><span class="product-code">MG • 012</span>
+              </div>
+              <div class="product-info">
+                <h3>Head Gasket</h3>
+                <p>Engine</p>
+                <strong>Price on request</strong>
+              </div>
+            </article>
+            <article class="product-card" data-category="Engine">
+              <div class="product-image">
+                <img src="assets/engine-mount.png" alt="Engine mount" /><span
+                  class="product-code"
+                  >MG • 013</span
+                >
+              </div>
+              <div class="product-info">
+                <h3>Engine Mount</h3>
+                <p>Engine</p>
+                <strong>Price on request</strong>
+              </div>
+            </article>
+            <article class="product-card" data-category="Electrical">
+              <div class="product-image">
+                <img src="assets/spark-plugs.png" alt="Spark plugs" /><span
+                  class="product-code"
+                  >MG • 014</span
+                >
+              </div>
+              <div class="product-info">
+                <h3>Spark Plugs</h3>
+                <p>Electrical</p>
+                <strong>Price on request</strong>
+              </div>
+            </article>
+            <article class="product-card" data-category="Drivetrain">
+              <div class="product-image">
+                <img
+                  src="assets/universal-joint.png"
+                  alt="Universal joint"
+                /><span class="product-code">MG • 015</span>
+              </div>
+              <div class="product-info">
+                <h3>Universal Joint</h3>
+                <p>Drivetrain</p>
+                <strong>Price on request</strong>
+              </div>
+            </article>
+            <article class="product-card" data-category="Suspension">
+              <div class="product-image">
+                <img src="assets/ball-joint.png" alt="Ball joint" /><span
+                  class="product-code"
+                  >MG • 016</span
+                >
+              </div>
+              <div class="product-info">
+                <h3>Ball Joint</h3>
+                <p>Suspension</p>
+                <strong>Price on request</strong>
+              </div>
+            </article>
+            <article class="product-card" data-category="Electrical">
+              <div class="product-image">
+                <img src="assets/headlight.png" alt="Vehicle headlight" /><span
+                  class="product-code"
+                  >MG • 017</span
+                >
+              </div>
+              <div class="product-info">
+                <h3>Headlight</h3>
+                <p>Electrical</p>
+                <strong>Price on request</strong>
+              </div>
+            </article>
+            <article class="product-card" data-category="Electrical">
+              <div class="product-image">
+                <img
+                  src="assets/tail-light.png"
+                  alt="Vehicle tail light"
+                /><span class="product-code">MG • 018</span>
+              </div>
+              <div class="product-info">
+                <h3>Tail Light</h3>
+                <p>Electrical</p>
+                <strong>Price on request</strong>
+              </div>
+            </article>
+          </div>
+          <div class="empty-state" id="emptyState" hidden>
+            No products found in this category.
+          </div>
+        </div>
+      </section>
+
+      <section class="about-section" id="about">
+        <div class="container about-inner">
+          <div class="about-logo">
+            <img src="assets/mganey-logo.webp" alt="M-Ganey Spare Parts logo" />
+          </div>
+          <div>
+            <div class="eyebrow light"><span></span> ABOUT OUR BUSINESS</div>
+            <h2>M-Ganey Spare Parts Co.</h2>
+            <p>
+              M-Ganey Spare Parts Co. is dedicated to providing quality
+              automotive spare parts to meet your vehicle's needs. We offer a
+              range of essential car components, with a focus on reliability,
+              quality, and customer satisfaction. Visit us in Howlwadaag
+              District, Mogadishu, or contact our team for product enquiries and
+              availability.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="contact">
+        <div class="container contact-layout">
+          <div>
+            <div class="eyebrow"><span></span> WE'RE HERE TO HELP</div>
+            <h2>Need a part?<br /><em>Talk to us.</em></h2>
+            <p>
+              Contact M-Ganey Spare Parts Co. for product enquiries,
+              availability and pricing.
+            </p>
+          </div>
+          <div class="contact-card">
+            <div class="contact-card-top">
+              <span class="contact-icon">
+                <svg
+                  viewBox="0 0 24 24"
+                  width="20"
+                  height="20"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.35 1.9.69 2.8a2 2 0 0 1-.45 2.11L8.08 9.92a16 16 0 0 0 6 6l1.29-1.27a2 2 0 0 1 2.11-.45c.9.34 1.84.57 2.8.69A2 2 0 0 1 22 16.92z"
+                  />
+                </svg>
+              </span>
+              <div>
+                <small>PHONE</small
+                ><strong
+                  ><a href="tel:+252618254540">+252 61 825 4540</a>
+                  /
+                  <a href="tel:+252617963726">+252 61 796 3726</a></strong
+                >
+              </div>
+            </div>
+            <div class="contact-divider"></div>
+            <div class="contact-card-top">
+              <span class="contact-icon">
+                <svg
+                  viewBox="0 0 24 24"
+                  width="20"
+                  height="20"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <rect x="3" y="5" width="18" height="14" rx="2" />
+                  <path d="m3 7 9 6 9-6" />
+                </svg>
+              </span>
+              <div>
+                <small>EMAIL</small
+                ><strong
+                  ><a href="mailto:mganeyspc@gmail.com">
+                    mganeyspc@gmail.com
+                  </a></strong
+                >
+              </div>
+            </div>
+            <div class="contact-divider"></div>
+            <div class="contact-card-top">
+              <span class="contact-icon">
+                <svg
+                  viewBox="0 0 24 24"
+                  width="20"
+                  height="20"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z" />
+                  <circle cx="12" cy="10" r="2.5" />
+                </svg>
+              </span>
+              <div>
+                <small>LOCATION</small
+                ><strong
+                  ><a
+                    href="https://www.google.com/maps/search/?api=1&query=Howlwadaag+District%2C+Mogadishu%2C+Somalia"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Howlwadaag District, Mogadishu, Somalia ↗
+                  </a></strong
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-top">
+        <a href="#home" class="footer-logo"
+          ><img src="assets/mganey-logo.webp" alt="M-Ganey Spare Parts"
+        /></a>
+        <div class="footer-links">
+          <a href="#home">Home</a><a href="#products">Products</a
+          ><a href="#about">About</a><a href="#contact">Contact</a>
+        </div>
+        <a href="#home" class="back-top">BACK TO TOP ↑</a>
+      </div>
+      <div class="container copyright">
+        © <span id="year"></span> M-Ganey Spare Parts Co. All rights reserved.
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
